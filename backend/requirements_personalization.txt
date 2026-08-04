@@ -1,0 +1,21 @@
+# Additional requirements for Personalized Plan feature
+
+# AI/ML
+torch>=2.0.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Data processing
+pyyaml>=6.0
+
+# Task queue (optional - for daily auto-generation)
+celery>=5.3.0
+redis>=5.0.0
+
+# Existing requirements (ensure these are installed)
+django>=5.0.0
+djangorestframework>=3.14.0
+djangorestframework-simplejwt>=5.3.0
+django-cors-headers>=4.3.0
+requests>=2.31.0
+python-dotenv>=1.0.0

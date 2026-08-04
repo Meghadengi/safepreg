@@ -1,0 +1,152 @@
+.navbar {
+  background: linear-gradient(135deg, #f8cdda 0%, #1fc8db 100%);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+}
+
+.navbar-brand {
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-icon {
+  font-size: 28px;
+}
+
+.navbar-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.navbar-link:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.plan-link {
+  background: rgba(248, 205, 218, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.plan-link:hover {
+  background: rgba(248, 205, 218, 0.5);
+  border-color: white;
+}
+
+.ai-chat-link {
+  background: rgba(103, 126, 234, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.ai-chat-link:hover {
+  background: rgba(103, 126, 234, 0.5);
+  border-color: white;
+}
+
+.sos-link {
+  background: rgba(239, 68, 68, 0.9);
+}
+
+.sos-link:hover {
+  background: rgba(220, 38, 38, 0.9);
+}
+
+.logout-btn {
+  margin-left: 8px;
+}
+
+.navbar-user {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  color: white;
+}
+
+.user-name {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.user-role {
+  font-size: 12px;
+  opacity: 0.9;
+  text-transform: capitalize;
+}
+
+@media (max-width: 768px) {
+  .navbar-toggle {
+    display: block;
+  }
+
+  .navbar-menu {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: linear-gradient(135deg, #f8cdda 0%, #1fc8db 100%);
+    flex-direction: column;
+    padding: 20px;
+    gap: 12px;
+    transform: translateY(-100%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+  }
+
+  .navbar-menu.active {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .navbar-link {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .navbar-user {
+    display: none;
+  }
+}
