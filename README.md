@@ -400,6 +400,7 @@ This project is licensed under the MIT License.
 
 - [Kavyajk2003](https://github.com/Kavyajk2003)
 - [laxmishapeti](https://github.com/laxmishapeti)
+- [Kaverishapeti](https://github.com/Kaverishapeti)
 
 ## 🙏 Acknowledgments
 
